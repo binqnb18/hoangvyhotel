@@ -222,8 +222,10 @@ function validateEmail(email: string): boolean {
 
 export default function BookingSection() {
   const sectionRef = useRef<HTMLElement>(null);
+  const honeypotRef = useRef<HTMLInputElement>(null);
   const [visible, setVisible] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [mobileStep, setMobileStep] = useState<1 | 2>(1);
   const [form, setForm] = useState({
@@ -268,7 +270,9 @@ export default function BookingSection() {
   function validateField(name: string, value: string): string {
     switch (name) {
       case 'name':
-        return value.trim().length < 2 ? 'Vui lòng nhập họ tên (ít nhất 2 ký tự)' : '';
+        if (value.trim().length < 2) return 'Vui lòng nhập họ tên (ít nhất 2 ký tự)';
+        if (value.trim().length > 120) return 'Họ tên quá dài (tối đa 120 ký tự)';
+        return '';
       case 'phone':
         if (!value.trim()) return 'Vui lòng nhập số điện thoại';
         if (!validatePhone(value)) return 'Số điện thoại không hợp lệ (VD: 0912 345 678)';
@@ -355,6 +359,7 @@ export default function BookingSection() {
     e.preventDefault();
     if (!validateAll()) return;
     setLoading(true);
+    setSubmitError(null);
 
     try {
       const response = await fetch('/api/send-booking', {
@@ -371,20 +376,31 @@ export default function BookingSection() {
           note: form.note,
           nights,
           totalPrice,
+          _facility: honeypotRef.current?.value ?? '',
         }),
       });
 
+      const data = await response.json().catch(() => ({}));
+
       if (!response.ok) {
-        const err = await response.json();
-        console.error('Booking email error:', err);
+        const msg =
+          typeof data.error === 'string'
+            ? data.error
+            : 'Không gửi được yêu cầu. Vui lòng thử lại hoặc gọi 0868 709 349.';
+        setSubmitError(msg);
+        console.error('Booking email error:', data);
+        setLoading(false);
+        return;
       }
+
+      setSubmitted(true);
+      setTimeout(() => setSubmitted(false), 4000);
     } catch (err) {
       console.error('Failed to send booking email:', err);
+      setSubmitError('Lỗi kết nối. Kiểm tra mạng hoặc gọi hotline.');
     }
 
     setLoading(false);
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 4000);
   };
 
   const handleNextStep = () => {
@@ -552,10 +568,12 @@ export default function BookingSection() {
                     type="button"
                     onClick={() => {
                       setSubmitted(false);
+                      setSubmitError(null);
                       setForm({ name: '', phone: '', email: '', checkin: '', checkout: '', roomType: '', quantity: '1', note: '' });
                       setErrors({});
                       setTouched({});
                       setMobileStep(1);
+                      if (honeypotRef.current) honeypotRef.current.value = '';
                     }}
                     className="w-full py-3 rounded-2xl text-sm font-semibold border transition-all duration-200 hover:shadow-md"
                     style={{ borderColor: 'var(--border)', color: 'var(--muted)', background: 'white' }}
@@ -596,7 +614,22 @@ export default function BookingSection() {
                     </div>
                   </div>
 
-                  <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+                  <form onSubmit={handleSubmit} className="relative space-y-5" noValidate>
+                    {/* Honeypot: bot hay điền — người không thấy */}
+                    <div
+                      className="absolute -left-[10000px] top-auto h-0 w-0 overflow-hidden opacity-0"
+                      aria-hidden="true"
+                    >
+                      <label htmlFor="booking-facility-hp">Công ty</label>
+                      <input
+                        ref={honeypotRef}
+                        id="booking-facility-hp"
+                        type="text"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        defaultValue=""
+                      />
+                    </div>
                     {/* STEP 1: Room type + dates (always visible on desktop, step 1 on mobile) */}
                     <div className={mobileStep === 2 ? 'hidden sm:block' : 'block'}>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -716,6 +749,7 @@ export default function BookingSection() {
                             name="name"
                             type="text"
                             placeholder="Nguyễn Văn A"
+                            maxLength={120}
                             value={form.name}
                             onChange={handleChange}
                             onBlur={handleBlur}
@@ -765,6 +799,16 @@ export default function BookingSection() {
                         )}
                       </div>
 
+                      {submitError && (
+                        <div
+                          className="rounded-xl px-4 py-3 text-sm"
+                          style={{ background: '#FEF2F2', border: '1px solid #FECACA', color: '#991B1B' }}
+                          role="alert"
+                        >
+                          {submitError}
+                        </div>
+                      )}
+
                       <div className="mt-5">
                         <label className="block text-xs font-semibold tracking-wider uppercase mb-2" style={{ color: 'var(--muted)' }}>
                           Yêu cầu đặc biệt
@@ -772,6 +816,7 @@ export default function BookingSection() {
                         <textarea
                           name="note"
                           rows={3}
+                          maxLength={2000}
                           placeholder="Phòng tầng cao, giường extra, giờ check-in sớm..."
                           value={form.note}
                           onChange={handleChange}
