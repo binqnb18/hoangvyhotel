@@ -67,7 +67,7 @@ export default function Footer() {
             Khách sạn gần biển trung tâm Quy Nhơn. Phòng sạch sẽ, giường êm ái.
             Free WiFi & Parking miễn phí.
           </p>
-          <p className="text-xs" style={{ color: '#7A6B5A' }}>Giá từ <strong style={{ color: 'var(--primary-light)' }}>250.000đ</strong>/đêm</p>
+          <p className="text-xs" style={{ color: '#7A6B5A' }}>Giá từ <strong style={{ color: 'var(--primary-light)' }}>300.000đ</strong>/đêm</p>
         </div>
 
         {/* Col 2 - Contact */}

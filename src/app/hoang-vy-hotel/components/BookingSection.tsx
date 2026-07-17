@@ -4,9 +4,9 @@ import React, { useEffect, useRef, useState } from 'react';
 
 const roomOptions = [
   { value: '', label: 'Chọn loại phòng', price: 0 },
-  { value: 'single', label: 'Phòng Đơn (Superior)', price: 250000 },
-  { value: 'twin', label: 'Phòng Đôi Nhỏ (Twin Bed)', price: 350000 },
-  { value: 'king', label: 'Phòng Đôi Lớn (King Bed)', price: 400000 },
+  { value: 'single', label: 'Phòng Đơn (Superior)', price: 300000 },
+  { value: 'twin', label: 'Phòng Đôi Nhỏ (Twin Bed)', price: 450000 },
+  { value: 'king', label: 'Phòng Đôi Lớn (King Bed)', price: 550000 },
 ];
 
 const quickContacts = [

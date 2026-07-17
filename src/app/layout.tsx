@@ -12,15 +12,15 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Hoàng Vy Hotel Quy Nhơn | View Biển Trung Tâm - Giá Từ 250k/Đêm',
-  description: 'Khách sạn Hoàng Vy Quy Nhơn – gần biển trung tâm, phòng sạch từ 250k/đêm. Free WiFi, đỗ xe miễn phí, thang máy. Đặt trực tiếp giá tốt, xác nhận 15 phút.',
+  title: 'Hoàng Vy Hotel Quy Nhơn | View Biển Trung Tâm - Giá Từ 300k/Đêm',
+  description: 'Khách sạn Hoàng Vy Quy Nhơn – gần biển trung tâm, phòng sạch từ 300k/đêm. Free WiFi, đỗ xe miễn phí, thang máy. Đặt trực tiếp giá tốt, xác nhận 15 phút.',
   alternates: {
     canonical: `${siteUrl}/hoang-vy-hotel`,
   },
   manifest: '/manifest.json',
   openGraph: {
-    title: 'Hoàng Vy Hotel Quy Nhơn | Gần Biển – Giá Từ 250k',
-    description: 'Phòng sạch từ 250k/đêm, free WiFi, đỗ xe miễn phí. Đặt trực tiếp giá tốt nhất.',
+    title: 'Hoàng Vy Hotel Quy Nhơn | Gần Biển – Giá Từ 300k',
+    description: 'Phòng sạch từ 300k/đêm, free WiFi, đỗ xe miễn phí. Đặt trực tiếp giá tốt nhất.',
     images: [{ url: '/assets/images/mat-tien-1774244012958.jpg', width: 1200, height: 630, alt: 'Mặt tiền Hoàng Vy Hotel Quy Nhơn' }],
     type: 'website',
     url: `${siteUrl}/hoang-vy-hotel`,
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Hoàng Vy Hotel Quy Nhơn | Gần Biển – Giá Từ 250k',
-    description: 'Phòng sạch từ 250k/đêm, free WiFi, đỗ xe miễn phí. Đặt trực tiếp giá tốt nhất.',
+    title: 'Hoàng Vy Hotel Quy Nhơn | Gần Biển – Giá Từ 300k',
+    description: 'Phòng sạch từ 300k/đêm, free WiFi, đỗ xe miễn phí. Đặt trực tiếp giá tốt nhất.',
     images: ['/assets/images/mat-tien-1774244012958.jpg'],
   },
   icons: {
@@ -61,7 +61,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               "@context": "https://schema.org",
               "@type": ["Hotel", "LocalBusiness"],
               "name": "Hoàng Vy Hotel Quy Nhơn",
-              "description": "Khách sạn gần biển trung tâm Quy Nhơn, phòng sạch từ 250.000đ/đêm. Free WiFi, đỗ xe miễn phí, thang máy.",
+              "description": "Khách sạn gần biển trung tâm Quy Nhơn, phòng sạch từ 300.000đ/đêm. Free WiFi, đỗ xe miễn phí, thang máy.",
               "url": "https://hoangvyhotel.com",
               "telephone": "+84868709349",
               "email": "hoangvyhotelquynhon@gmail.com",
@@ -77,7 +77,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 "latitude": "13.7765",
                 "longitude": "109.2237"
               },
-              "priceRange": "250.000đ - 400.000đ",
+              "priceRange": "300.000đ - 550.000đ",
               "starRating": { "@type": "Rating", "ratingValue": "3" },
               "aggregateRating": {
                 "@type": "AggregateRating",
