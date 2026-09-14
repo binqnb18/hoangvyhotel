@@ -11,41 +11,47 @@ interface GalleryImage {
 }
 
 const galleryImages: GalleryImage[] = [
-{
-  src: '/assets/images/mat-tien-1774158540462.jpg',
-  alt: 'Mặt tiền khách sạn Hoàng Vy Quy Nhơn - tòa nhà hiện đại 5 tầng tại trung tâm thành phố',
-  label: 'Mặt tiền khách sạn'
-},
-{
-  src: "https://img.rocket.new/generatedImages/rocket_gen_img_1ce9f87bd-1774158746008.png",
-  alt: 'Toàn cảnh khách sạn Hoàng Vy nhìn từ ngoài đường - vị trí trung tâm Quy Nhơn',
-  label: 'Toàn cảnh khách sạn'
-},
-{
-  src: "https://img.rocket.new/generatedImages/rocket_gen_img_10a0f4ace-1767530147750.png",
-  alt: 'Phòng đôi sạch sẽ thoáng mát tại Hoàng Vy Hotel với giường đôi êm ái và nội thất hiện đại',
-  label: 'Phòng đôi tiêu chuẩn'
-},
-{
-  src: 'https://img.rocket.new/generatedImages/rocket_gen_img_1f2c35c75-1773399837551.png',
-  alt: 'Lobby khách sạn Hoàng Vy trang nhã với ánh sáng tự nhiên và nội thất ấm áp',
-  label: 'Sảnh đón tiếp'
-},
-{
-  src: "/assets/images/phong-don-1774158997235.jpg",
-  alt: 'Phòng đơn Superior thực tế tại Hoàng Vy Hotel với giường đơn êm ái, điều hòa và tivi',
-  label: 'Phòng đơn Superior'
-},
-{
-  src: "/assets/images/z7608273685362_76f45ce1a070fa38d9a15e7c2bc22bd3-1774159434554.jpg",
-  alt: 'Phòng King Bed rộng rãi tại Hoàng Vy Hotel với giường king size và view đẹp',
-  label: 'Phòng King Bed'
-},
-{
-  src: '/assets/images/ti-vi-noi_that-1774159547780.jpg',
-  alt: 'Tivi và nội thất phòng khách sạn Hoàng Vy - tủ quần áo, tủ lạnh mini, khu vực ngồi tiện nghi',
-  label: 'Tivi & Nội thất'
-}];
+  {
+    src: '/assets/images/mat-tien-1774158540462.jpg',
+    alt: 'Mặt tiền khách sạn Hoàng Vy Quy Nhơn - tòa nhà hiện đại tại trung tâm thành phố',
+    label: 'Mặt tiền khách sạn',
+  },
+  {
+    src: '/assets/images/phong-thuc-te-doi-nho-1.png',
+    alt: 'Phòng đôi nhỏ thực tế Hoàng Vy Hotel - hai giường đơn sạch sẽ, điều hòa, sàn gạch sáng',
+    label: 'Phòng đôi nhỏ (Twin)',
+  },
+  {
+    src: '/assets/images/phong-thuc-te-doi-nho-2.png',
+    alt: 'Toàn cảnh phòng đôi nhỏ Hoàng Vy - khu vực ngồi, tủ quần áo và cửa ra ban công',
+    label: 'Phòng đôi nhỏ – tổng thể',
+  },
+  {
+    src: '/assets/images/phong-thuc-te-doi-nho-3.png',
+    alt: 'Phòng twin bed Hoàng Vy Hotel - hai giường đơn trắng sạch, điều hòa và quạt treo tường',
+    label: 'Phòng twin bed',
+  },
+  {
+    src: '/assets/images/phong-thuc-te-doi-lon-1.png',
+    alt: 'Phòng đôi lớn Hoàng Vy - giường đôi và giường đơn, nội thất gỗ ấm áp',
+    label: 'Phòng đôi lớn',
+  },
+  {
+    src: '/assets/images/phong-thuc-te-doi-lon-2.png',
+    alt: 'Phòng đôi lớn Hoàng Vy Hotel - hai giường đôi rộng rãi, ban công view thành phố',
+    label: 'Phòng đôi lớn – ban công',
+  },
+  {
+    src: '/assets/images/phong-thuc-te-don-1.png',
+    alt: 'Phòng đơn Superior thực tế Hoàng Vy - giường đơn sạch sẽ, điều hòa, view hành lang sáng',
+    label: 'Phòng đơn Superior',
+  },
+  {
+    src: '/assets/images/phong-thuc-te-noi-that-1.png',
+    alt: 'Nội thất phòng Hoàng Vy - tivi treo tường, khu vực ngồi, tủ quần áo và tủ lạnh mini',
+    label: 'Tivi & Nội thất',
+  },
+];
 
 
 export default function GallerySection() {

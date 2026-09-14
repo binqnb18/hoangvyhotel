@@ -101,7 +101,7 @@ export default function CTASection() {
           <span style={{ color: '#3D3020' }}>·</span>
           <span style={{ color: '#B8A898' }}>500+ khách hài lòng</span>
           <span style={{ color: '#3D3020' }}>·</span>
-          <span style={{ color: '#B8A898' }}>Từ 300.000đ/đêm</span>
+          <span style={{ color: '#B8A898' }}>Từ 250.000đ/đêm</span>
           <span style={{ color: '#3D3020' }}>·</span>
           <span style={{ color: '#B8A898' }}>Giá tốt nhất khi đặt trực tiếp</span>
         </div>

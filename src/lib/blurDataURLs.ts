@@ -35,6 +35,14 @@ export const imageBlurMap: Record<string, string> = {
   '/assets/images/phong_doi-1774159293332.jpg': ROOM_BLUR,
   '/assets/images/z7608273685362_76f45ce1a070fa38d9a15e7c2bc22bd3-1774159434554.jpg': ROOM_BLUR,
   '/assets/images/ti-vi-noi_that-1774159547780.jpg': ROOM_BLUR,
+  '/assets/images/phong-thuc-te-doi-nho-1.png': ROOM_BLUR,
+  '/assets/images/phong-thuc-te-doi-nho-2.png': ROOM_BLUR,
+  '/assets/images/phong-thuc-te-doi-nho-3.png': ROOM_BLUR,
+  '/assets/images/phong-thuc-te-doi-nho-4.png': ROOM_BLUR,
+  '/assets/images/phong-thuc-te-doi-lon-1.png': ROOM_BLUR,
+  '/assets/images/phong-thuc-te-doi-lon-2.png': ROOM_BLUR,
+  '/assets/images/phong-thuc-te-don-1.png': ROOM_BLUR,
+  '/assets/images/phong-thuc-te-noi-that-1.png': ROOM_BLUR,
 };
 
 /**

@@ -112,7 +112,7 @@ export default function HeroSection() {
               className="italic font-bold"
               style={{ color: '#C9A84C' }}
             >
-              Khách Sạn Gần Biển Trung Tâm, Giá Từ 300k
+              Khách Sạn Gần Biển Trung Tâm, Giá Từ 250k
             </span>
           </h1>
 
@@ -122,7 +122,7 @@ export default function HeroSection() {
             style={{ color: '#B8A898' }}
           >
             Ngay trung tâm thành phố Quy Nhơn, chỉ vài phút đi bộ ra biển. Phòng
-            sạch sẽ, thoáng mát từ 300.000đ/đêm. Free WiFi, đỗ xe miễn phí, thang
+            sạch sẽ, thoáng mát từ 250.000đ/đêm. Free WiFi, đỗ xe miễn phí, thang
             máy hiện đại. Đặt trực tiếp nhận giá tốt nhất và xác nhận nhanh chóng.
           </p>
 
@@ -155,7 +155,7 @@ export default function HeroSection() {
                 color: '#C9A84C',
               }}
             >
-              🏷️ Từ 300.000đ/đêm
+              🏷️ Từ 250.000đ/đêm
             </div>
           </div>
 

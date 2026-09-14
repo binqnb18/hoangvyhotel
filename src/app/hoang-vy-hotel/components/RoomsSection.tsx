@@ -29,7 +29,7 @@ const rooms: RoomData[] = [
     roomNums: '102, 202, 302, 402',
     features: ['1 giường đơn', 'Điều hòa', 'Tivi', 'WiFi miễn phí', 'Tủ lạnh mini', 'Nước nóng'],
     badge: null,
-    overnight: { price: '300.000đ', unit: '/đêm' },
+    overnight: { price: '250.000đ', unit: '/đêm' },
     hourly: { price: '130.000đ', unit: '/2 giờ' },
   },
   {
@@ -41,7 +41,7 @@ const rooms: RoomData[] = [
     roomNums: '101, 201, 301, 401, 501',
     features: ['2 giường đơn', 'Điều hòa', 'Tivi', 'WiFi miễn phí', 'Tủ lạnh mini', 'Nước nóng'],
     badge: 'Phổ biến nhất',
-    overnight: { price: '450.000đ', unit: '/đêm' },
+    overnight: { price: '350.000đ', unit: '/đêm' },
     hourly: { price: '160.000đ', unit: '/2 giờ' },
   },
   {
@@ -53,7 +53,7 @@ const rooms: RoomData[] = [
     roomNums: '103, 203, 303, 403, 502',
     features: ['1 giường king size', 'Điều hòa', 'Tivi', 'WiFi miễn phí', 'Tủ lạnh mini', 'Nước nóng'],
     badge: null,
-    overnight: { price: '550.000đ', unit: '/đêm' },
+    overnight: { price: '450.000đ', unit: '/đêm' },
     hourly: { price: '200.000đ', unit: '/2 giờ' },
   },
 ];
